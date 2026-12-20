@@ -1,14 +1,3 @@
-// ==UserScript==
-// @name      ` Rota Tidy up 13.12.2026
-// @namespace https://www.bestmafia.com/
-// @version 1.0
-// @description Rota Tidy up 13.12.2026
-// @match http://www.mafia-rules.net/*
-// @match https://www.mafia-rules.net/*
-// @grant none
-// @license MIT
-// ==/UserScript==
-
 (function () {
     const allowedClanHashes = [
         "b805e08566288d0105f6f79297d1bf84",
