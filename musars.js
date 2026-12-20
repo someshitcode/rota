@@ -1,3 +1,4 @@
+
 (function () {
     const allowedClanHashes = [
         "b805e08566288d0105f6f79297d1bf84",
